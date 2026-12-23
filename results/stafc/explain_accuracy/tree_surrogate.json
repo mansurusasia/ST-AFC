@@ -1,0 +1,54 @@
+{
+  "pjme_h3": {
+    "Ridge (refit)": {
+      "tree_depth3_R2": -0.5901334156361557,
+      "tree_depth5_R2": -0.43529403798082655
+    },
+    "Holt-Winters (ETS)": {
+      "tree_depth3_R2": 0.5324032987974023,
+      "tree_depth5_R2": 0.5875525671639732
+    },
+    "ridge+HW combo (no rules)": {
+      "tree_depth3_R2": 0.32214737726412224,
+      "tree_depth5_R2": 0.41477597628770746
+    },
+    "LightGBM (refit)": {
+      "tree_depth3_R2": 0.2422930283938013,
+      "tree_depth5_R2": 0.3330985722832911
+    },
+    "LSTM (refit)": {
+      "tree_depth3_R2": 0.1928736843698673,
+      "tree_depth5_R2": 0.3860875366311064
+    },
+    "GBM (frozen)": {
+      "tree_depth3_R2": 0.6370448693644525,
+      "tree_depth5_R2": 0.7194796038886497
+    }
+  },
+  "pjm_h13": {
+    "Ridge (refit)": {
+      "tree_depth3_R2": 0.07086110712847538,
+      "tree_depth5_R2": 0.03612993171933421
+    },
+    "Holt-Winters (ETS)": {
+      "tree_depth3_R2": 0.014360875185710498,
+      "tree_depth5_R2": 0.014294249752912935
+    },
+    "ridge+HW combo (no rules)": {
+      "tree_depth3_R2": 0.11705449164346948,
+      "tree_depth5_R2": 0.03251037132990764
+    },
+    "LightGBM (refit)": {
+      "tree_depth3_R2": 0.18355413436520696,
+      "tree_depth5_R2": 0.12862118835708924
+    },
+    "LSTM (refit)": {
+      "tree_depth3_R2": 0.14393654099346287,
+      "tree_depth5_R2": 0.19053863711651953
+    },
+    "GBM (frozen)": {
+      "tree_depth3_R2": -0.020223023354656533,
+      "tree_depth5_R2": 0.12186746256835079
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "pjme_h3": {
+    "case": "pjme_h3",
+    "best_MAE_all_models": 1239.009874857621,
+    "selected_STAFC": "ST-AFC + ridge+HW combo",
+    "models": {
+      "Ridge (refit)": {
+        "MAE": 1315.0557698189566,
+        "MAE_above_best_%": 6.137634292065197,
+        "explanation_R2": 0.06547638502111475,
+        "wording_turnover": null,
+        "grid_surrogate_R2": 0.06547638502111475,
+        "tree3_surrogate_R2": -0.5901334156361557
+      },
+      "Holt-Winters (ETS)": {
+        "MAE": 1408.7659540093803,
+        "MAE_above_best_%": 13.700946424762472,
+        "explanation_R2": 0.5324032987974023,
+        "wording_turnover": null,
+        "grid_surrogate_R2": 0.27723160641583955,
+        "tree3_surrogate_R2": 0.5324032987974023
+      },
+      "ridge+HW combo (no rules)": {
+        "MAE": 1313.4875887614214,
+        "MAE_above_best_%": 6.0110670152938805,
+        "explanation_R2": 0.32214737726412224,
+        "wording_turnover": null,
+        "grid_surrogate_R2": 0.20788970284218533,
+        "tree3_surrogate_R2": 0.32214737726412224
+      },
+      "LightGBM (refit)": {
+        "MAE": 1819.74567100369,
+        "MAE_above_best_%": 46.870957845497664,
+        "explanation_R2": 0.2422930283938013,
+        "wording_turnover": null,
+        "grid_surrogate_R2": 0.13143352639403671,
+        "tree3_surrogate_R2": 0.2422930283938013
+      },
+      "LSTM (refit)": {
+        "MAE": 2043.1433336259677,
+        "MAE_above_best_%": 64.90129538804139,
+        "explanation_R2": 0.1928736843698673,
+        "wording_turnover": null,
+        "grid_surrogate_R2": 0.10814708135111117,
+        "tree3_surrogate_R2": 0.1928736843698673
+      },
+      "GBM (frozen)": {
+        "MAE": 1888.723486528807,
+        "MAE_above_best_%": 52.43813022441381,
+        "explanation_R2": 0.6370448693644525,
+        "wording_turnover": null,
+        "grid_surrogate_R2": -2.187928744564324,
+        "tree3_surrogate_R2": 0.6370448693644525
+      },
+      "ANFIS (refit)": {
+        "MAE": 1239.009874857621,
+        "MAE_above_best_%": 0.0,
+        "explanation_R2": -0.1301532939083856,
+        "wording_turnover": 0.3515151515151515
+      },
+      "PSO-ANFIS (refit)": {
+        "MAE": 1579.6539915471176,
+        "MAE_above_best_%": 27.493252765934663,
+        "explanation_R2": -76.50115046815348,
+        "wording_turnover": 0.9454545454545453
+      },
+      "ST-AFC + ridge": {
+        "MAE": 1467.6778777080192,
+        "MAE_above_best_%": 18.455704630818627,
+        "explanation_R2": 0.9996692720214052,
+        "wording_turnover": 0.0
+      },
+      "ST-AFC + ridge+HW combo": {
+        "MAE": 1295.058281895362,
+        "MAE_above_best_%": 4.523644901876311,
+        "explanation_R2": 0.9708484776007323,
+        "wording_turnover": 0.0
+      },
+      "eTS (evolving)": {
+        "MAE": 1834.0249909773197,
+        "MAE_above_best_%": 48.02343614800277,
+        "explanation_R2": -13.239045872627962,
+        "wording_turnover": 0.0
+      },
+      "ANFIS (fixed premises)": {
+        "MAE": 1393.2167271817348,
+        "MAE_above_best_%": 12.445974439213735,
+        "explanation_R2": 0.5295991513265186
+      }
+    }
+  },
+  "pjm_h13": {
+    "case": "pjm_h13",
+    "best_MAE_all_models": 4781.831204273285,
+    "selected_STAFC": "ST-AFC + Holt-Winters",
+    "models": {
+      "Ridge (refit)": {
+        "MAE": 5169.110871739307,
+        "MAE_above_best_%": 8.098982396533149,
+        "explanation_R2": 0.07086110712847538,
+        "wording_turnover": null,
+        "grid_surrogate_R2": -0.13792956725451178,
+        "tree3_surrogate_R2": 0.07086110712847538
+      },
+      "Holt-Winters (ETS)": {
+        "MAE": 5170.38168080414,
+        "MAE_above_best_%": 8.12555817912659,
+        "explanation_R2": 0.06285134362620926,
+        "wording_turnover": null,
+        "grid_surrogate_R2": 0.06285134362620926,
+        "tree3_surrogate_R2": 0.014360875185710498
+      },
+      "ridge+HW combo (no rules)": {
+        "MAE": 4781.831204273285,
+        "MAE_above_best_%": 0.0,
+        "explanation_R2": 0.11705449164346948,
+        "wording_turnover": null,
+        "grid_surrogate_R2": -0.006392515023626366,
+        "tree3_surrogate_R2": 0.11705449164346948
+      },
+      "LightGBM (refit)": {
+        "MAE": 6175.515816909917,
+        "MAE_above_best_%": 29.14541632902401,
+        "explanation_R2": 0.18355413436520696,
+        "wording_turnover": null,
+        "grid_surrogate_R2": -0.039538894165258576,
+        "tree3_surrogate_R2": 0.18355413436520696
+      },
+      "LSTM (refit)": {
+        "MAE": 5643.687085377267,
+        "MAE_above_best_%": 18.023552992288483,
+        "explanation_R2": 0.14393654099346287,
+        "wording_turnover": null,
+        "grid_surrogate_R2": -0.18587720176802658,
+        "tree3_surrogate_R2": 0.14393654099346287
+      },
+      "GBM (frozen)": {
+        "MAE": 6303.111767036918,
+        "MAE_above_best_%": 31.813765433713748,
+        "explanation_R2": -0.020223023354656533,
+        "wording_turnover": null,
+        "grid_surrogate_R2": -0.3083865696362358,
+        "tree3_surrogate_R2": -0.020223023354656533
+      },
+      "ANFIS (refit)": {
+        "MAE": 6054.190971747729,
+        "MAE_above_best_%": 26.60821164781808,
+        "explanation_R2": -0.6510260707617388,
+        "wording_turnover": 0.3866666666666667
+      },
+      "PSO-ANFIS (refit)": {
+        "MAE": 7239.223234939182,
+        "MAE_above_best_%": 51.39018768520829,
+        "explanation_R2": -12.120583436780484,
+        "wording_turnover": 0.9488888888888888
+      },
+      "ST-AFC + ridge": {
+        "MAE": 6148.843024728863,
+        "MAE_above_best_%": 28.587621813876396,
+        "explanation_R2": 0.9998812582916461,
+        "wording_turnover": 0.0
+      },
+      "ST-AFC + Holt-Winters": {
+        "MAE": 5086.317800364003,
+        "MAE_above_best_%": 6.367573071559152,
+        "explanation_R2": 0.9991487652296106,
+        "wording_turnover": 0.0
+      },
+      "eTS (evolving)": {
+        "MAE": 6696.665693917036,
+        "MAE_above_best_%": 40.04395822112161,
+        "explanation_R2": 0.3662620345022928,
+        "wording_turnover": 0.0
+      },
+      "ANFIS (fixed premises)": {
+        "MAE": 7082.496438924611,
+        "MAE_above_best_%": 48.112640040395725,
+        "explanation_R2": -12.667361468413235
+      }
+    }
+  }
+}
