@@ -1,0 +1,286 @@
+{
+  "case": "pjm_h13",
+  "accuracy": {
+    "Seasonal naive": {
+      "MAE": 6247.414010128913,
+      "RMSE": 8200.15532015082,
+      "MAPE_%": 6.573709155848515,
+      "DM_p_STAFC_ridge_vs_this": 0.784963115367463,
+      "STAFC_ridge_MAE_change_%": -1.5777885896506416,
+      "update_ms": NaN
+    },
+    "ridge (frozen)": {
+      "MAE": 9382.23038088455,
+      "RMSE": 10740.444548930302,
+      "MAPE_%": 10.643402329707104,
+      "DM_p_STAFC_ridge_vs_this": 1.347187131116005e-12,
+      "STAFC_ridge_MAE_change_%": -34.462885954531906,
+      "update_ms": NaN
+    },
+    "GBM (frozen)": {
+      "MAE": 6303.111767036918,
+      "RMSE": 8461.361188501618,
+      "MAPE_%": 6.618315427695608,
+      "DM_p_STAFC_ridge_vs_this": 0.7693366720119655,
+      "STAFC_ridge_MAE_change_%": -2.447501297927579,
+      "update_ms": NaN
+    },
+    "MLP (frozen)": {
+      "MAE": 32975.16017051903,
+      "RMSE": 40837.89074556639,
+      "MAPE_%": 35.29073554744787,
+      "DM_p_STAFC_ridge_vs_this": 9.442956166302468e-08,
+      "STAFC_ridge_MAE_change_%": -81.35310642031044,
+      "update_ms": NaN
+    },
+    "ST-AFC + ridge": {
+      "MAE": 6148.843024728863,
+      "RMSE": 7741.284862624927,
+      "MAPE_%": 6.743695381778685,
+      "DM_p_STAFC_ridge_vs_this": NaN,
+      "STAFC_ridge_MAE_change_%": 0.0,
+      "update_ms": 0.39677321910858154
+    },
+    "ST-AFC + GBM": {
+      "MAE": 6648.968673726616,
+      "RMSE": 8670.336845090711,
+      "MAPE_%": 7.064175776560982,
+      "DM_p_STAFC_ridge_vs_this": 0.20600252888268672,
+      "STAFC_ridge_MAE_change_%": -7.521852990133604,
+      "update_ms": 0.3860532525212985
+    },
+    "ST-AFC + MLP": {
+      "MAE": 28510.149976333192,
+      "RMSE": 37294.60344636909,
+      "MAPE_%": 30.56006080732158,
+      "DM_p_STAFC_ridge_vs_this": 6.322944688827288e-11,
+      "STAFC_ridge_MAE_change_%": -78.43279312864671,
+      "update_ms": 0.30014649382792413
+    },
+    "Ridge (refit)": {
+      "MAE": 5169.110871739307,
+      "RMSE": 7059.756340829093,
+      "MAPE_%": 5.441312200813626,
+      "DM_p_STAFC_ridge_vs_this": 0.002413165782864015,
+      "STAFC_ridge_MAE_change_%": 18.953591387369386,
+      "update_ms": NaN
+    },
+    "ANFIS (refit)": {
+      "MAE": 6054.190971747729,
+      "RMSE": 8123.744629202329,
+      "MAPE_%": 6.404782476246326,
+      "DM_p_STAFC_ridge_vs_this": 0.8368144679632535,
+      "STAFC_ridge_MAE_change_%": 1.563413731460317,
+      "update_ms": 216.80808018644822
+    },
+    "ANFIS (frozen)": {
+      "MAE": 14158.211354354315,
+      "RMSE": 20950.75921632556,
+      "MAPE_%": 14.78499315521424,
+      "DM_p_STAFC_ridge_vs_this": 0.0012135156910295954,
+      "STAFC_ridge_MAE_change_%": -56.570481462421405,
+      "update_ms": 187.094105000142
+    },
+    "PSO-ANFIS (refit)": {
+      "MAE": 7239.223234939182,
+      "RMSE": 9794.347403978796,
+      "MAPE_%": 7.6493039113064265,
+      "DM_p_STAFC_ridge_vs_this": 0.029787064086619207,
+      "STAFC_ridge_MAE_change_%": -15.062116125218218,
+      "update_ms": 429.73058403355765
+    },
+    "PSO-ANFIS (frozen)": {
+      "MAE": 20157.008315888077,
+      "RMSE": 29024.80745465359,
+      "MAPE_%": 21.436763217637132,
+      "DM_p_STAFC_ridge_vs_this": 4.325984487478309e-11,
+      "STAFC_ridge_MAE_change_%": -69.49525977085476,
+      "update_ms": 336.6314809973119
+    },
+    "LSTM (refit)": {
+      "MAE": 5643.687085377267,
+      "RMSE": 7205.509035416907,
+      "MAPE_%": 6.054836827491721,
+      "DM_p_STAFC_ridge_vs_this": 0.12410249678675847,
+      "STAFC_ridge_MAE_change_%": 8.950814099180837,
+      "update_ms": 1227.8370959676258
+    },
+    "LSTM (frozen)": {
+      "MAE": 6442.858270348018,
+      "RMSE": 8151.628883772495,
+      "MAPE_%": 6.9202046939691435,
+      "DM_p_STAFC_ridge_vs_this": 0.42789829143585506,
+      "STAFC_ridge_MAE_change_%": -4.56342873429797,
+      "update_ms": 886.0162210039562
+    },
+    "Holt-Winters (ETS)": {
+      "MAE": 5170.38168080414,
+      "RMSE": 6882.165649169578,
+      "MAPE_%": 5.45656716954391,
+      "DM_p_STAFC_ridge_vs_this": 0.0010750218831711614,
+      "STAFC_ridge_MAE_change_%": 18.92435422238585,
+      "update_ms": 278.4568752154601
+    },
+    "ridge (frozen) + bias correction": {
+      "MAE": 6306.054186279171,
+      "RMSE": 7676.019185181304,
+      "MAPE_%": 6.983270163533111,
+      "DM_p_STAFC_ridge_vs_this": 0.40862903441799264,
+      "STAFC_ridge_MAE_change_%": -2.493019515949768,
+      "update_ms": NaN
+    },
+    "ridge (frozen) + linear correction": {
+      "MAE": 6359.189384913462,
+      "RMSE": 7844.625005805509,
+      "MAPE_%": 7.0230208761623505,
+      "DM_p_STAFC_ridge_vs_this": 0.23228179023547516,
+      "STAFC_ridge_MAE_change_%": -3.307754297798149,
+      "update_ms": NaN
+    },
+    "LightGBM (refit)": {
+      "MAE": 6175.515816909917,
+      "RMSE": 8064.167551570615,
+      "MAPE_%": 6.604256137835264,
+      "DM_p_STAFC_ridge_vs_this": 0.958774270125302,
+      "STAFC_ridge_MAE_change_%": -0.4319119725678222,
+      "update_ms": 241.32545765986345
+    },
+    "LightGBM (frozen)": {
+      "MAE": 6349.628364125596,
+      "RMSE": 8330.070515329086,
+      "MAPE_%": 6.6523838430247135,
+      "DM_p_STAFC_ridge_vs_this": 0.6978768744213386,
+      "STAFC_ridge_MAE_change_%": -3.162158915175861,
+      "update_ms": 97.33573198900558
+    }
+  },
+  "mae_by_window": {
+    "whole test": {
+      "Seasonal naive": 6247.414010128913,
+      "ridge (frozen)": 9382.23038088455,
+      "GBM (frozen)": 6303.111767036918,
+      "MLP (frozen)": 32975.16017051903,
+      "ST-AFC + ridge": 6148.843024728863,
+      "ST-AFC + GBM": 6648.968673726616,
+      "ST-AFC + MLP": 28510.149976333192,
+      "Ridge (refit)": 5169.110871739307,
+      "ANFIS (refit)": 6054.190971747729,
+      "ANFIS (frozen)": 14158.211354354315,
+      "PSO-ANFIS (refit)": 7239.223234939182,
+      "PSO-ANFIS (frozen)": 20157.008315888077,
+      "LSTM (refit)": 5643.687085377267,
+      "LSTM (frozen)": 6442.858270348018,
+      "Holt-Winters (ETS)": 5170.38168080414,
+      "ridge (frozen) + bias correction": 6306.054186279171,
+      "ridge (frozen) + linear correction": 6359.189384913462,
+      "LightGBM (refit)": 6175.515816909917,
+      "LightGBM (frozen)": 6349.628364125596
+    },
+    "pre-COVID 2020": {
+      "Seasonal naive": 6819.538095238095,
+      "ridge (frozen)": 7259.081997091513,
+      "GBM (frozen)": 2325.647905312512,
+      "MLP (frozen)": 9828.813320491,
+      "ST-AFC + ridge": 8450.149817238209,
+      "ST-AFC + GBM": 5803.406459249993,
+      "ST-AFC + MLP": 33798.6592887144,
+      "Ridge (refit)": 6992.56748021905,
+      "ANFIS (refit)": 6294.9723669008235,
+      "ANFIS (frozen)": 6349.236338635684,
+      "PSO-ANFIS (refit)": 6577.088040940782,
+      "PSO-ANFIS (frozen)": 7352.418045524171,
+      "LSTM (refit)": 7159.184088777282,
+      "LSTM (frozen)": 7456.275491571835,
+      "Holt-Winters (ETS)": 6981.637424377824,
+      "ridge (frozen) + bias correction": 6572.507244285314,
+      "ridge (frozen) + linear correction": 7725.398773635929,
+      "LightGBM (refit)": 2692.036703736868,
+      "LightGBM (frozen)": 3800.9488907597115
+    },
+    "COVID shock": {
+      "Seasonal naive": 5902.467633928572,
+      "ridge (frozen)": 10515.215506775772,
+      "GBM (frozen)": 5169.682702488819,
+      "MLP (frozen)": 7998.275988065689,
+      "ST-AFC + ridge": 9196.374044921493,
+      "ST-AFC + GBM": 6427.227489409537,
+      "ST-AFC + MLP": 24222.313955833713,
+      "Ridge (refit)": 8230.888549301379,
+      "ANFIS (refit)": 4524.517181153455,
+      "ANFIS (frozen)": 6978.7011280013585,
+      "PSO-ANFIS (refit)": 3544.4432421349575,
+      "PSO-ANFIS (frozen)": 8428.509618693595,
+      "LSTM (refit)": 5510.692166507062,
+      "LSTM (frozen)": 5296.024518051582,
+      "Holt-Winters (ETS)": 4856.552673368776,
+      "ridge (frozen) + bias correction": 9128.88717924137,
+      "ridge (frozen) + linear correction": 9529.406232728259,
+      "LightGBM (refit)": 4500.893572945759,
+      "LightGBM (frozen)": 4841.435199389105
+    },
+    "recovery": {
+      "Seasonal naive": 5523.736320970696,
+      "ridge (frozen)": 7996.308467973553,
+      "GBM (frozen)": 6995.892115792902,
+      "MLP (frozen)": 13404.923765203122,
+      "ST-AFC + ridge": 5423.908722609543,
+      "ST-AFC + GBM": 6471.4916492424545,
+      "ST-AFC + MLP": 26107.262019597045,
+      "Ridge (refit)": 4561.220170769745,
+      "ANFIS (refit)": 7695.843371118861,
+      "ANFIS (frozen)": 8178.648551856249,
+      "PSO-ANFIS (refit)": 8515.448158149085,
+      "PSO-ANFIS (frozen)": 8802.798640014485,
+      "LSTM (refit)": 6513.146118282893,
+      "LSTM (frozen)": 6055.989879467198,
+      "Holt-Winters (ETS)": 5211.219119989874,
+      "ridge (frozen) + bias correction": 6059.025694116143,
+      "ridge (frozen) + linear correction": 6195.061366685039,
+      "LightGBM (refit)": 7234.940679461862,
+      "LightGBM (frozen)": 6577.173456989591
+    },
+    "normalisation": {
+      "Seasonal naive": 5785.762086513994,
+      "ridge (frozen)": 9349.715434670608,
+      "GBM (frozen)": 5420.90771499512,
+      "MLP (frozen)": 24804.980045121738,
+      "ST-AFC + ridge": 5670.726098886568,
+      "ST-AFC + GBM": 6542.786640404854,
+      "ST-AFC + MLP": 21519.03553239103,
+      "Ridge (refit)": 4305.055989405515,
+      "ANFIS (refit)": 5655.594596317038,
+      "ANFIS (frozen)": 11585.949840843843,
+      "PSO-ANFIS (refit)": 6655.555477583139,
+      "PSO-ANFIS (frozen)": 19039.878758579835,
+      "LSTM (refit)": 5170.408640363986,
+      "LSTM (frozen)": 5923.3417805851905,
+      "Holt-Winters (ETS)": 4676.396883235999,
+      "ridge (frozen) + bias correction": 5857.441075697417,
+      "ridge (frozen) + linear correction": 5798.773302560649,
+      "LightGBM (refit)": 5862.3873062787725,
+      "LightGBM (frozen)": 5551.555777627539
+    },
+    "growth surge": {
+      "Seasonal naive": 6887.319519919079,
+      "ridge (frozen)": 9901.388023035328,
+      "GBM (frozen)": 7201.501677704747,
+      "MLP (frozen)": 50746.66020269556,
+      "ST-AFC + ridge": 6335.485748567881,
+      "ST-AFC + GBM": 6878.655815766921,
+      "ST-AFC + MLP": 35415.420885554646,
+      "Ridge (refit)": 5676.159872460572,
+      "ANFIS (refit)": 5981.75415548694,
+      "ANFIS (frozen)": 19654.063888855,
+      "PSO-ANFIS (refit)": 7734.874293969104,
+      "PSO-ANFIS (frozen)": 27035.862936878653,
+      "LSTM (refit)": 5668.265877884265,
+      "LSTM (frozen)": 7072.8516318463035,
+      "Holt-Winters (ETS)": 5493.8925849021625,
+      "ridge (frozen) + bias correction": 6461.504778509436,
+      "ridge (frozen) + linear correction": 6473.984158010423,
+      "LightGBM (refit)": 6486.355614786624,
+      "LightGBM (frozen)": 7279.909732568473
+    }
+  },
+  "synthetic_step_shift": null
+}
