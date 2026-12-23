@@ -1,0 +1,70 @@
+{
+  "pjme_h3": {
+    "val_MAE_by_radius": {
+      "0.2": 1519.3595014645916,
+      "0.3": 1476.854951045941,
+      "0.4": 1488.2075442955465,
+      "0.5": 1582.6493144634974,
+      "0.7": 1594.7206495226228
+    },
+    "selected_radius": 0.3,
+    "test_MAE": 1834.0249909773197,
+    "rank_among_all": 18,
+    "n_models_ranked": 24,
+    "best_existing": "ANFIS (refit)",
+    "best_existing_MAE": 1239.009874857621,
+    "pct_above_best": 48.02343614800277,
+    "pct_vs_best_existing": 48.02343614800277,
+    "vs_ANFIS_refit_%": 48.02343614800277,
+    "DM_p_vs_STAFC_frozen_ridge": 0.11785488566867924,
+    "DM_p_vs_STAFC_adaptive": 0.03101560924060395,
+    "STAFC_adaptive": "ST-AFC + ridge+HW combo",
+    "STAFC_adaptive_MAE": 1295.058281895362,
+    "STAFC_frozen_ridge_MAE": 1467.6778777080192,
+    "rules": {
+      "first": 5,
+      "last": 5,
+      "min": 5,
+      "max": 5
+    },
+    "wording_turnover_mean": 0.0,
+    "updates_with_any_change_%": 0.0,
+    "wording_fidelity_R2": -13.239045872627962,
+    "n_updates": 67,
+    "update_ms": 0.43273944783010587
+  },
+  "pjm_h13": {
+    "val_MAE_by_radius": {
+      "0.2": 10453.170154033443,
+      "0.3": 10051.187077164523,
+      "0.4": 10080.63489400863,
+      "0.5": 9890.581429472113,
+      "0.7": 9135.480993117397
+    },
+    "selected_radius": 0.7,
+    "test_MAE": 6696.665693917036,
+    "rank_among_all": 18,
+    "n_models_ranked": 24,
+    "best_existing": "ridge+HW combo (no rules)",
+    "best_existing_MAE": 4781.831204273285,
+    "pct_above_best": 40.04395822112161,
+    "pct_vs_best_existing": 40.04395822112161,
+    "vs_ANFIS_refit_%": 10.612065677601779,
+    "DM_p_vs_STAFC_frozen_ridge": 0.3654951194239696,
+    "DM_p_vs_STAFC_adaptive": 0.000128697767789659,
+    "STAFC_adaptive": "ST-AFC + Holt-Winters",
+    "STAFC_adaptive_MAE": 5086.317800364003,
+    "STAFC_frozen_ridge_MAE": 6148.843024728863,
+    "rules": {
+      "first": 6,
+      "last": 6,
+      "min": 6,
+      "max": 6
+    },
+    "wording_turnover_mean": 0.0,
+    "updates_with_any_change_%": 0.0,
+    "wording_fidelity_R2": 0.3662620345022928,
+    "n_updates": 91,
+    "update_ms": 0.9518506595158724
+  }
+}
