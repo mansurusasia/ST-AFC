@@ -1,0 +1,272 @@
+{
+  "case": "pjm_h13",
+  "validation_start": "2018-07-01",
+  "selected": "ST-AFC + Holt-Winters",
+  "best_existing": "Ridge (refit)",
+  "margin": 0.05,
+  "tuning": {
+    "ridge": {
+      "chosen": {
+        "rule_penalty": 3.0,
+        "half_life": 104
+      },
+      "val_MAE": 7914.239719789926,
+      "grid": {
+        "no correction": 6974.2277825775855,
+        "penalty=0.3, half_life=None": 8151.615601465467,
+        "penalty=0.3, half_life=104": 8032.477331872055,
+        "penalty=1.0, half_life=None": 8077.807910867382,
+        "penalty=1.0, half_life=104": 7949.9078200164,
+        "penalty=3.0, half_life=None": 8085.227860608466,
+        "penalty=3.0, half_life=104": 7914.239719789926,
+        "penalty=10.0, half_life=None": 8117.584555072221,
+        "penalty=10.0, half_life=104": 7915.709442920325,
+        "penalty=30.0, half_life=None": 8156.889520967898,
+        "penalty=30.0, half_life=104": 7941.400844588501,
+        "penalty=100.0, half_life=None": 8178.042885770974,
+        "penalty=100.0, half_life=104": 7949.012826733503,
+        "penalty=300.0, half_life=None": 8185.490288622751,
+        "penalty=300.0, half_life=104": 7950.914538284018
+      }
+    },
+    "HW": {
+      "chosen": {
+        "rule_penalty": 3.0,
+        "half_life": 104
+      },
+      "val_MAE": 4896.685971727139,
+      "grid": {
+        "no correction": 5072.593270081097,
+        "penalty=0.3, half_life=None": 5110.62428706026,
+        "penalty=0.3, half_life=104": 5084.359585641747,
+        "penalty=1.0, half_life=None": 4953.802957680394,
+        "penalty=1.0, half_life=104": 4935.830989389433,
+        "penalty=3.0, half_life=None": 4905.538216704326,
+        "penalty=3.0, half_life=104": 4896.685971727139,
+        "penalty=10.0, half_life=None": 4934.374959593014,
+        "penalty=10.0, half_life=104": 4929.819904469578,
+        "penalty=30.0, half_life=None": 4963.390972616638,
+        "penalty=30.0, half_life=104": 4955.49244911485,
+        "penalty=100.0, half_life=None": 4975.382808972339,
+        "penalty=100.0, half_life=104": 4965.789511714425,
+        "penalty=300.0, half_life=None": 4979.034772952181,
+        "penalty=300.0, half_life=104": 4968.884875068684
+      }
+    },
+    "combo": {
+      "chosen": {
+        "rule_penalty": 10.0,
+        "half_life": 104
+      },
+      "val_MAE": 5614.119214842283,
+      "grid": {
+        "no correction": 5527.7687014294825,
+        "penalty=0.3, half_life=None": 6122.728340668278,
+        "penalty=0.3, half_life=104": 6074.97152465027,
+        "penalty=1.0, half_life=None": 5868.816767977107,
+        "penalty=1.0, half_life=104": 5810.8491586575465,
+        "penalty=3.0, half_life=None": 5713.581629576865,
+        "penalty=3.0, half_life=104": 5654.754171284166,
+        "penalty=10.0, half_life=None": 5677.458053353087,
+        "penalty=10.0, half_life=104": 5614.119214842283,
+        "penalty=30.0, half_life=None": 5698.005854193803,
+        "penalty=30.0, half_life=104": 5634.385841989034,
+        "penalty=100.0, half_life=None": 5709.678263494056,
+        "penalty=100.0, half_life=104": 5645.2516699958005,
+        "penalty=300.0, half_life=None": 5713.509246103767,
+        "penalty=300.0, half_life=104": 5648.735424635918
+      }
+    }
+  },
+  "accuracy": {
+    "Seasonal naive": {
+      "MAE": 6247.414010128913,
+      "RMSE": 8200.15532015082,
+      "MAPE_%": 6.573709155848515,
+      "new": false,
+      "rank": 11
+    },
+    "ridge (frozen)": {
+      "MAE": 9382.23038088455,
+      "RMSE": 10740.444548930302,
+      "MAPE_%": 10.643402329707104,
+      "new": false,
+      "rank": 19
+    },
+    "GBM (frozen)": {
+      "MAE": 6303.111767036918,
+      "RMSE": 8461.361188501618,
+      "MAPE_%": 6.618315427695608,
+      "new": false,
+      "rank": 12
+    },
+    "MLP (frozen)": {
+      "MAE": 32975.16017051903,
+      "RMSE": 40837.89074556639,
+      "MAPE_%": 35.29073554744787,
+      "new": false,
+      "rank": 23
+    },
+    "ST-AFC + ridge": {
+      "MAE": 6148.843024728863,
+      "RMSE": 7741.284862624927,
+      "MAPE_%": 6.743695381778685,
+      "new": false,
+      "rank": 9
+    },
+    "ST-AFC + GBM": {
+      "MAE": 6648.968673726616,
+      "RMSE": 8670.336845090711,
+      "MAPE_%": 7.064175776560982,
+      "new": false,
+      "rank": 17
+    },
+    "ST-AFC + MLP": {
+      "MAE": 28510.149976333192,
+      "RMSE": 37294.60344636909,
+      "MAPE_%": 30.56006080732158,
+      "new": false,
+      "rank": 22
+    },
+    "Ridge (refit)": {
+      "MAE": 5169.110871739307,
+      "RMSE": 7059.756340829093,
+      "MAPE_%": 5.441312200813626,
+      "new": false,
+      "rank": 4
+    },
+    "ANFIS (refit)": {
+      "MAE": 6054.190971747729,
+      "RMSE": 8123.744629202329,
+      "MAPE_%": 6.404782476246326,
+      "new": false,
+      "rank": 8
+    },
+    "ANFIS (frozen)": {
+      "MAE": 14158.211354354315,
+      "RMSE": 20950.75921632556,
+      "MAPE_%": 14.78499315521424,
+      "new": false,
+      "rank": 20
+    },
+    "PSO-ANFIS (refit)": {
+      "MAE": 7239.223234939182,
+      "RMSE": 9794.347403978796,
+      "MAPE_%": 7.6493039113064265,
+      "new": false,
+      "rank": 18
+    },
+    "PSO-ANFIS (frozen)": {
+      "MAE": 20157.008315888077,
+      "RMSE": 29024.80745465359,
+      "MAPE_%": 21.436763217637132,
+      "new": false,
+      "rank": 21
+    },
+    "LSTM (refit)": {
+      "MAE": 5643.687085377267,
+      "RMSE": 7205.509035416907,
+      "MAPE_%": 6.054836827491721,
+      "new": false,
+      "rank": 7
+    },
+    "LSTM (frozen)": {
+      "MAE": 6442.858270348018,
+      "RMSE": 8151.628883772495,
+      "MAPE_%": 6.9202046939691435,
+      "new": false,
+      "rank": 16
+    },
+    "Holt-Winters (ETS)": {
+      "MAE": 5170.38168080414,
+      "RMSE": 6882.165649169578,
+      "MAPE_%": 5.45656716954391,
+      "new": false,
+      "rank": 5
+    },
+    "ridge (frozen) + bias correction": {
+      "MAE": 6306.054186279171,
+      "RMSE": 7676.019185181304,
+      "MAPE_%": 6.983270163533111,
+      "new": false,
+      "rank": 13
+    },
+    "ridge (frozen) + linear correction": {
+      "MAE": 6359.189384913462,
+      "RMSE": 7844.625005805509,
+      "MAPE_%": 7.0230208761623505,
+      "new": false,
+      "rank": 15
+    },
+    "LightGBM (refit)": {
+      "MAE": 6175.515816909917,
+      "RMSE": 8064.167551570615,
+      "MAPE_%": 6.604256137835264,
+      "new": false,
+      "rank": 10
+    },
+    "LightGBM (frozen)": {
+      "MAE": 6349.628364125596,
+      "RMSE": 8330.070515329086,
+      "MAPE_%": 6.6523838430247135,
+      "new": false,
+      "rank": 14
+    },
+    "ST-AFC + ridge (refit)": {
+      "MAE": 5189.857088817856,
+      "RMSE": 7103.854280950062,
+      "MAPE_%": 5.434515862052593,
+      "new": true,
+      "DM_p_vs_best_existing": 0.8884871201234203,
+      "noninferior_p_vs_best_existing": 0.06310062906743562,
+      "MAE_vs_best_existing_%": 0.4013498180503783,
+      "rank": 6
+    },
+    "ST-AFC + Holt-Winters": {
+      "MAE": 5086.317800364003,
+      "RMSE": 6776.319315686621,
+      "MAPE_%": 5.369277990117526,
+      "new": true,
+      "DM_p_vs_best_existing": 0.7213911626337088,
+      "noninferior_p_vs_best_existing": 0.08371834128589647,
+      "MAE_vs_best_existing_%": -1.6016888286910724,
+      "rank": 3
+    },
+    "ST-AFC + ridge+HW combo": {
+      "MAE": 4835.700364369369,
+      "RMSE": 6539.03064601229,
+      "MAPE_%": 5.0526328371230615,
+      "new": true,
+      "DM_p_vs_best_existing": 0.055802379601588674,
+      "noninferior_p_vs_best_existing": 0.0008700005946914048,
+      "MAE_vs_best_existing_%": -6.450055254043175,
+      "rank": 2
+    },
+    "ridge+HW combo (no rules)": {
+      "MAE": 4781.831204273285,
+      "RMSE": 6543.511574652408,
+      "MAPE_%": 5.015577303884425,
+      "new": true,
+      "DM_p_vs_best_existing": 0.0015999968683736094,
+      "noninferior_p_vs_best_existing": 9.362614495457479e-07,
+      "MAE_vs_best_existing_%": -7.492191153866856,
+      "rank": 1
+    }
+  },
+  "fidelity_selected": {
+    "table_vs_deployed_R2": 0.9991487652296106,
+    "top2_rules_vs_deployed_R2": 0.943198485309093
+  },
+  "stability_selected": {
+    "n_rules": 28,
+    "n_updates": 91,
+    "wording_changes": 0,
+    "mean_abs_change_pp": 0.13893004115226337,
+    "max_abs_change_pp": 4.0,
+    "baseline_mean_abs_change_pp": 0.10111111111111112,
+    "sign_flip_rate": 0.01715481171548117,
+    "spearman_first_vs_last": 0.052140694725769036
+  },
+  "latency_update_ms": 1.1015847815612618,
+  "synthetic_step_shift": null
+}
