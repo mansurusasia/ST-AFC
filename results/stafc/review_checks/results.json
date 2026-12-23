@@ -1,0 +1,210 @@
+{
+  "pjme_h1": {
+    "surrogate_GBM": {
+      "once_pretest_R2": 0.12086095086250359,
+      "refit_next_block_R2": 0.4210900011059673,
+      "whole_test_insample_R2": 0.5577263145434369
+    },
+    "noninferiority_vs_frozen_base": {
+      "ridge": {
+        "MAE_change_%": 2.7834685821272354,
+        "noninferior_p_5pct": 0.3151706161391317
+      },
+      "GBM": {
+        "MAE_change_%": 2.0799094474559965,
+        "noninferior_p_5pct": 0.26420278297729377
+      },
+      "MLP": {
+        "MAE_change_%": -20.517932562782004,
+        "noninferior_p_5pct": 0.00022074618017661768
+      }
+    },
+    "stafc_grid_share": {
+      "ridge": {
+        "mean_abs_baseline_pp": 0.6089552238805971,
+        "mean_abs_grid_pp": 0.9331474856070752,
+        "grid_share_%": 60.51137060235706
+      },
+      "GBM": {
+        "mean_abs_baseline_pp": 0.3567164179104478,
+        "mean_abs_grid_pp": 1.2307870518487676,
+        "grid_share_%": 77.52972357505759
+      },
+      "MLP": {
+        "mean_abs_baseline_pp": 0.6402985074626866,
+        "mean_abs_grid_pp": 3.7299074982116327,
+        "grid_share_%": 85.34855092342748
+      }
+    },
+    "ANFIS (refit)": {
+      "n_updates": 67,
+      "wording_turnover_mean": 0.35454545454545455,
+      "wording_turnover_excl_trend": 0.3242424242424242,
+      "updates_with_any_change_%": 80.3030303030303,
+      "wording_description_vs_deployed_R2": -1.7493116108360325
+    },
+    "PSO-ANFIS (refit)": {
+      "n_updates": 67,
+      "wording_turnover_mean": 0.9181818181818181,
+      "wording_turnover_excl_trend": 0.8606060606060607,
+      "updates_with_any_change_%": 100.0,
+      "wording_description_vs_deployed_R2": -22.325761965810482
+    }
+  },
+  "pjme_h3": {
+    "surrogate_GBM": {
+      "once_pretest_R2": -9.147125453205526,
+      "refit_next_block_R2": -2.187928744564324,
+      "whole_test_insample_R2": 0.6570383437032605
+    },
+    "noninferiority_vs_frozen_base": {
+      "ridge": {
+        "MAE_change_%": 0.4422964797291762,
+        "noninferior_p_5pct": 0.30617941062213977
+      },
+      "GBM": {
+        "MAE_change_%": -4.34890551732453,
+        "noninferior_p_5pct": 0.09719165392426928
+      },
+      "MLP": {
+        "MAE_change_%": -0.49244888261381625,
+        "noninferior_p_5pct": 0.21508469432111152
+      }
+    },
+    "stafc_grid_share": {
+      "ridge": {
+        "mean_abs_baseline_pp": 1.5970149253731345,
+        "mean_abs_grid_pp": 1.512012315304514,
+        "grid_share_%": 48.63297096666652
+      },
+      "GBM": {
+        "mean_abs_baseline_pp": 1.1716417910447763,
+        "mean_abs_grid_pp": 1.424917137158293,
+        "grid_share_%": 54.877134567648625
+      },
+      "MLP": {
+        "mean_abs_baseline_pp": 2.3731343283582085,
+        "mean_abs_grid_pp": 2.778740168053234,
+        "grid_share_%": 53.93648797129619
+      }
+    },
+    "ANFIS (refit)": {
+      "n_updates": 67,
+      "wording_turnover_mean": 0.3515151515151515,
+      "wording_turnover_excl_trend": 0.3151515151515152,
+      "updates_with_any_change_%": 65.15151515151516,
+      "wording_description_vs_deployed_R2": -0.1301532939083856
+    },
+    "PSO-ANFIS (refit)": {
+      "n_updates": 67,
+      "wording_turnover_mean": 0.9454545454545453,
+      "wording_turnover_excl_trend": 0.8969696969696969,
+      "updates_with_any_change_%": 100.0,
+      "wording_description_vs_deployed_R2": -76.50115046815348
+    }
+  },
+  "pjm_h4": {
+    "surrogate_GBM": {
+      "once_pretest_R2": -2.00932989888692,
+      "refit_next_block_R2": -0.23570522503656144,
+      "whole_test_insample_R2": 0.22425073607994894
+    },
+    "noninferiority_vs_frozen_base": {
+      "ridge": {
+        "MAE_change_%": -5.6506304831495875,
+        "noninferior_p_5pct": 3.8760333351998615e-05
+      },
+      "GBM": {
+        "MAE_change_%": -12.04994612516872,
+        "noninferior_p_5pct": 8.980021912264687e-08
+      },
+      "MLP": {
+        "MAE_change_%": -32.10910203004117,
+        "noninferior_p_5pct": 1.2109793991598981e-12
+      }
+    },
+    "stafc_grid_share": {
+      "ridge": {
+        "mean_abs_baseline_pp": 1.4624309392265196,
+        "mean_abs_grid_pp": 1.69877275613814,
+        "grid_share_%": 53.7381617840409
+      },
+      "GBM": {
+        "mean_abs_baseline_pp": 2.5502762430939234,
+        "mean_abs_grid_pp": 2.092760645310726,
+        "grid_share_%": 45.073099689065785
+      },
+      "MLP": {
+        "mean_abs_baseline_pp": 12.955801104972375,
+        "mean_abs_grid_pp": 36.08258143077957,
+        "grid_share_%": 73.58028459538441
+      }
+    },
+    "ANFIS (refit)": {
+      "n_updates": 91,
+      "wording_turnover_mean": 0.28444444444444444,
+      "wording_turnover_excl_trend": 0.23555555555555552,
+      "updates_with_any_change_%": 65.55555555555556,
+      "wording_description_vs_deployed_R2": 0.12399893082773694
+    },
+    "PSO-ANFIS (refit)": {
+      "n_updates": 91,
+      "wording_turnover_mean": 0.8933333333333334,
+      "wording_turnover_excl_trend": 0.8599999999999999,
+      "updates_with_any_change_%": 100.0,
+      "wording_description_vs_deployed_R2": -31.41208858261465
+    }
+  },
+  "pjm_h13": {
+    "surrogate_GBM": {
+      "once_pretest_R2": -2.3674620902871713,
+      "refit_next_block_R2": -0.3083865696362358,
+      "whole_test_insample_R2": 0.20540981733607566
+    },
+    "noninferiority_vs_frozen_base": {
+      "ridge": {
+        "MAE_change_%": -34.462885954531906,
+        "noninferior_p_5pct": 6.341899620873334e-15
+      },
+      "GBM": {
+        "MAE_change_%": 5.48708192830103,
+        "noninferior_p_5pct": 0.5390511631996118
+      },
+      "MLP": {
+        "MAE_change_%": -13.540526175147194,
+        "noninferior_p_5pct": 0.06723192381190585
+      }
+    },
+    "stafc_grid_share": {
+      "ridge": {
+        "mean_abs_baseline_pp": 4.4165745856353595,
+        "mean_abs_grid_pp": 2.3089101761430606,
+        "grid_share_%": 34.33076213724876
+      },
+      "GBM": {
+        "mean_abs_baseline_pp": 2.745856353591161,
+        "mean_abs_grid_pp": 2.3318750462900195,
+        "grid_share_%": 45.92356039834217
+      },
+      "MLP": {
+        "mean_abs_baseline_pp": 52.40386740331492,
+        "mean_abs_grid_pp": 26.527135912637046,
+        "grid_share_%": 33.60800547086915
+      }
+    },
+    "ANFIS (refit)": {
+      "n_updates": 91,
+      "wording_turnover_mean": 0.3866666666666667,
+      "wording_turnover_excl_trend": 0.36,
+      "updates_with_any_change_%": 83.33333333333334,
+      "wording_description_vs_deployed_R2": -0.6510260707617388
+    },
+    "PSO-ANFIS (refit)": {
+      "n_updates": 91,
+      "wording_turnover_mean": 0.9488888888888888,
+      "wording_turnover_excl_trend": 0.9355555555555555,
+      "updates_with_any_change_%": 100.0,
+      "wording_description_vs_deployed_R2": -12.120583436780484
+    }
+  }
+}
