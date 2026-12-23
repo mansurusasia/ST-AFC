@@ -1,0 +1,194 @@
+{
+  "case": "pjme_h3",
+  "h": 3,
+  "n_test": 67,
+  "update_every": 1,
+  "accuracy": {
+    "Seasonal naive": {
+      "MAE": 1469.6451676297918,
+      "RMSE": 1941.8607591801158,
+      "MAPE_%": 4.5964115474339
+    },
+    "ridge (frozen)": {
+      "MAE": 1461.2149753109434,
+      "RMSE": 1768.7577634463223,
+      "MAPE_%": 4.613746180785846
+    },
+    "ST-AFC + ridge": {
+      "MAE": 1467.6778777080192,
+      "RMSE": 1931.5406144425942,
+      "MAPE_%": 4.514419492164857,
+      "DM_p_vs_frozen_base": 0.9603968461428807,
+      "DM_p_vs_refit_ridge": 0.1530788263760715
+    },
+    "GBM (frozen)": {
+      "MAE": 1888.723486528807,
+      "RMSE": 2336.607524041799,
+      "MAPE_%": 5.828368487171483
+    },
+    "ST-AFC + GBM": {
+      "MAE": 1806.5846866161514,
+      "RMSE": 2245.9123426094666,
+      "MAPE_%": 5.57936813078289,
+      "DM_p_vs_frozen_base": 0.5298434473075826,
+      "DM_p_vs_refit_ridge": 0.021090484100530413
+    },
+    "MLP (frozen)": {
+      "MAE": 2523.4290119392294,
+      "RMSE": 3194.9528409394293,
+      "MAPE_%": 7.91736660622561
+    },
+    "ST-AFC + MLP": {
+      "MAE": 2511.002413966382,
+      "RMSE": 3134.5615140116097,
+      "MAPE_%": 7.987290922051504,
+      "DM_p_vs_frozen_base": 0.940571441308769,
+      "DM_p_vs_refit_ridge": 1.0065140247378672e-06
+    },
+    "Ridge (refit)": {
+      "MAE": 1315.0557698189566,
+      "RMSE": 1660.8145745221477,
+      "MAPE_%": 4.104818703702761
+    }
+  },
+  "stable_period_MAE": {
+    "Seasonal naive": 1439.6681615822652,
+    "ridge (frozen)": 1340.2942540831436,
+    "GBM (frozen)": 1438.5501117405802,
+    "MLP (frozen)": 2603.214308777819
+  },
+  "mae_by_window": {
+    "whole test": {
+      "Seasonal naive": 1469.6451676297918,
+      "ridge (frozen)": 1461.2149753109434,
+      "ST-AFC + ridge": 1467.6778777080192,
+      "GBM (frozen)": 1888.723486528807,
+      "ST-AFC + GBM": 1806.5846866161514,
+      "MLP (frozen)": 2523.4290119392294,
+      "ST-AFC + MLP": 2511.002413966382,
+      "Ridge (refit)": 1315.0557698189566
+    },
+    "normal weather": {
+      "Seasonal naive": 1375.9413740399386,
+      "ridge (frozen)": 1323.2118641230918,
+      "ST-AFC + ridge": 1339.781670101366,
+      "GBM (frozen)": 1745.4272948602295,
+      "ST-AFC + GBM": 1770.3515221818163,
+      "MLP (frozen)": 2312.1666947276967,
+      "ST-AFC + MLP": 2214.524499981628,
+      "Ridge (refit)": 1167.5804675967006
+    },
+    "extreme weather": {
+      "Seasonal naive": 1745.2445605411244,
+      "ridge (frozen)": 1867.1064788046267,
+      "ST-AFC + ridge": 1843.843194198174,
+      "GBM (frozen)": 2310.1828737893275,
+      "ST-AFC + GBM": 1913.1528173053723,
+      "MLP (frozen)": 3144.7887684437355,
+      "ST-AFC + MLP": 3382.9962786274214,
+      "Ridge (refit)": 1748.8066587079434
+    }
+  },
+  "loss_vs_stable": {
+    "Seasonal naive": {
+      "whole test": 0.020822163639835134,
+      "normal weather": -0.044264914125966115,
+      "extreme weather": 0.21225474530395672
+    },
+    "ridge (frozen)": {
+      "whole test": 0.09021953265816096,
+      "normal weather": -0.012745253445660243,
+      "extreme weather": 0.39305713884587234
+    },
+    "GBM (frozen)": {
+      "whole test": 0.3129354835220426,
+      "normal weather": 0.21332394375079633,
+      "extreme weather": 0.6059106004962951
+    },
+    "MLP (frozen)": {
+      "whole test": -0.03064876240483172,
+      "normal weather": -0.11180317082183144,
+      "extreme weather": 0.208040674115755
+    }
+  },
+  "synthetic_step_shift": {
+    "ridge (frozen)": 3467.5894404345177,
+    "ST-AFC + ridge": 3041.2098563194777,
+    "GBM (frozen)": 2216.954046338267,
+    "ST-AFC + GBM": 2351.6962397398256,
+    "MLP (frozen)": 3746.7198815558454,
+    "ST-AFC + MLP": 3884.468695082995,
+    "Ridge (refit)": 2567.5028355226286
+  },
+  "fidelity": {
+    "ridge": {
+      "table_vs_deployed_R2": 0.9996692720214052,
+      "table_vs_deployed_max_abs_pp": 0.0820416753058148,
+      "top2_rules_vs_deployed_R2": 0.9290204099845846,
+      "top2_rules_vs_deployed_MAE_pp": 0.38812441118630636
+    },
+    "GBM": {
+      "table_vs_deployed_R2": 0.9997108703617211,
+      "table_vs_deployed_max_abs_pp": 0.07982554113571617,
+      "top2_rules_vs_deployed_R2": 0.9359256976429257,
+      "top2_rules_vs_deployed_MAE_pp": 0.308977598508955
+    },
+    "MLP": {
+      "table_vs_deployed_R2": 0.9998804311460634,
+      "table_vs_deployed_max_abs_pp": 0.07067175241539658,
+      "top2_rules_vs_deployed_R2": 0.9359455456874313,
+      "top2_rules_vs_deployed_MAE_pp": 0.6375523861201745
+    },
+    "posthoc_surrogate_of_frozen_GBM_R2": -9.147125453205526
+  },
+  "stability": {
+    "ridge": {
+      "n_rules": 28,
+      "n_updates": 67,
+      "wording_changes": 0,
+      "mean_abs_change_pp": 0.07867564534231201,
+      "max_abs_change_pp": 3.5,
+      "baseline_mean_abs_change_pp": 0.043939393939393945,
+      "sign_flip_rate": 0.009137635636778984,
+      "spearman_first_vs_last": 0.8219471286582887
+    },
+    "GBM": {
+      "n_rules": 28,
+      "n_updates": 67,
+      "wording_changes": 0,
+      "mean_abs_change_pp": 0.1307519640852974,
+      "max_abs_change_pp": 4.9,
+      "baseline_mean_abs_change_pp": 0.05303030303030302,
+      "sign_flip_rate": 0.017816091954022988,
+      "spearman_first_vs_last": 0.5791895316710189
+    },
+    "MLP": {
+      "n_rules": 28,
+      "n_updates": 67,
+      "wording_changes": 0,
+      "mean_abs_change_pp": 0.15751964085297418,
+      "max_abs_change_pp": 9.5,
+      "baseline_mean_abs_change_pp": 0.06818181818181818,
+      "sign_flip_rate": 0.008493771234428085,
+      "spearman_first_vs_last": 0.7234692403779345
+    },
+    "reclustered_rules_wording_turnover": 0.2765151515151515
+  },
+  "latency": {
+    "ridge": {
+      "base_fit_once_ms": 2.5590029981685802,
+      "stafc_update_ms": 0.21426861218711946,
+      "stafc_predict_ms": 0.06735040315378235
+    },
+    "GBM": {
+      "base_fit_once_ms": 200.42633700359147,
+      "stafc_update_ms": 0.1760625083663209,
+      "stafc_predict_ms": 0.0551137011133329
+    },
+    "MLP": {
+      "base_fit_once_ms": 60.30191999161616,
+      "stafc_update_ms": 0.18025664269486302,
+      "stafc_predict_ms": 0.05879883507593298
+    }
+  }
+}

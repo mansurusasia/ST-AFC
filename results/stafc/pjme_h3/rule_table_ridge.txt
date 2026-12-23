@@ -1,0 +1,37 @@
+All 28 rules (ST-AFC + ridge, last update):
+R0: ALWAYS (baseline) THEN adjust by -1.8%
+R1: IF season is COLD AND temperature is COLDER THAN NORMAL AND recent base error is OVER-FORECAST THEN adjust by +2.7%
+R2: IF season is COLD AND temperature is COLDER THAN NORMAL AND recent base error is ON TARGET THEN adjust by +8.6%
+R3: IF season is COLD AND temperature is COLDER THAN NORMAL AND recent base error is UNDER-FORECAST THEN adjust by +2.1%
+R4: IF season is COLD AND temperature is NORMAL AND recent base error is OVER-FORECAST THEN adjust by -0.4%
+R5: IF season is COLD AND temperature is NORMAL AND recent base error is ON TARGET THEN adjust by -5.0%
+R6: IF season is COLD AND temperature is NORMAL AND recent base error is UNDER-FORECAST THEN adjust by +0.2%
+R7: IF season is COLD AND temperature is WARMER THAN NORMAL AND recent base error is OVER-FORECAST THEN adjust by +1.9%
+R8: IF season is COLD AND temperature is WARMER THAN NORMAL AND recent base error is ON TARGET THEN adjust by +3.8%
+R9: IF season is COLD AND temperature is WARMER THAN NORMAL AND recent base error is UNDER-FORECAST THEN adjust by +5.6%
+R10: IF season is MILD AND temperature is COLDER THAN NORMAL AND recent base error is OVER-FORECAST THEN adjust by -3.1%
+R11: IF season is MILD AND temperature is COLDER THAN NORMAL AND recent base error is ON TARGET THEN adjust by -3.6%
+R12: IF season is MILD AND temperature is COLDER THAN NORMAL AND recent base error is UNDER-FORECAST THEN adjust by -1.8%
+R13: IF season is MILD AND temperature is NORMAL AND recent base error is OVER-FORECAST THEN adjust by -0.3%
+R14: IF season is MILD AND temperature is NORMAL AND recent base error is ON TARGET THEN adjust by -0.5%
+R15: IF season is MILD AND temperature is NORMAL AND recent base error is UNDER-FORECAST THEN adjust by +0.6%
+R16: IF season is MILD AND temperature is WARMER THAN NORMAL AND recent base error is OVER-FORECAST THEN adjust by -1.0%
+R17: IF season is MILD AND temperature is WARMER THAN NORMAL AND recent base error is ON TARGET THEN adjust by -1.5%
+R18: IF season is MILD AND temperature is WARMER THAN NORMAL AND recent base error is UNDER-FORECAST THEN adjust by -3.5%
+R19: IF season is HOT AND temperature is COLDER THAN NORMAL AND recent base error is OVER-FORECAST THEN adjust by -3.6%
+R20: IF season is HOT AND temperature is COLDER THAN NORMAL AND recent base error is ON TARGET THEN adjust by -3.6%
+R21: IF season is HOT AND temperature is COLDER THAN NORMAL AND recent base error is UNDER-FORECAST THEN adjust by -0.6%
+R22: IF season is HOT AND temperature is NORMAL AND recent base error is OVER-FORECAST THEN adjust by +2.3%
+R23: IF season is HOT AND temperature is NORMAL AND recent base error is ON TARGET THEN adjust by -3.0%
+R24: IF season is HOT AND temperature is NORMAL AND recent base error is UNDER-FORECAST THEN adjust by +3.5%
+R25: IF season is HOT AND temperature is WARMER THAN NORMAL AND recent base error is OVER-FORECAST THEN adjust by +1.1%
+R26: IF season is HOT AND temperature is WARMER THAN NORMAL AND recent base error is ON TARGET THEN adjust by +1.0%
+R27: IF season is HOT AND temperature is WARMER THAN NORMAL AND recent base error is UNDER-FORECAST THEN adjust by -2.1%
+
+Most active over the last 12 test periods:
+R0: ALWAYS (baseline) THEN adjust by -1.8%
+R20: IF season is HOT AND temperature is COLDER THAN NORMAL AND recent base error is ON TARGET THEN adjust by -3.6%
+R7: IF season is COLD AND temperature is WARMER THAN NORMAL AND recent base error is OVER-FORECAST THEN adjust by +1.9%
+R4: IF season is COLD AND temperature is NORMAL AND recent base error is OVER-FORECAST THEN adjust by -0.4%
+R13: IF season is MILD AND temperature is NORMAL AND recent base error is OVER-FORECAST THEN adjust by -0.3%
+R19: IF season is HOT AND temperature is COLDER THAN NORMAL AND recent base error is OVER-FORECAST THEN adjust by -3.6%
