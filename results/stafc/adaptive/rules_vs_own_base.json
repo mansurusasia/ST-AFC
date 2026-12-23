@@ -1,0 +1,94 @@
+{
+  "pjme_h1": {
+    "ST-AFC + ridge (refit)": {
+      "vs": "Ridge (refit)",
+      "MAE_change_%": -0.5806091102874333,
+      "noninferior_p_5pct": 0.016094820866535003,
+      "DM_p": 0.8142932903331926,
+      "selected": false
+    },
+    "ST-AFC + Holt-Winters": {
+      "vs": "Holt-Winters (ETS)",
+      "MAE_change_%": 2.2267209979540015,
+      "noninferior_p_5pct": 0.0038886375462007885,
+      "DM_p": 0.01120467093852286,
+      "selected": false
+    },
+    "ST-AFC + ridge+HW combo": {
+      "vs": "ridge+HW combo (no rules)",
+      "MAE_change_%": 0.6634642639953725,
+      "noninferior_p_5pct": 0.005739452025531722,
+      "DM_p": 0.6714201723202666,
+      "selected": true
+    }
+  },
+  "pjme_h3": {
+    "ST-AFC + ridge (refit)": {
+      "vs": "Ridge (refit)",
+      "MAE_change_%": -1.53495490276907,
+      "noninferior_p_5pct": 0.15130840035713727,
+      "DM_p": 0.8042808590242034,
+      "selected": false
+    },
+    "ST-AFC + Holt-Winters": {
+      "vs": "Holt-Winters (ETS)",
+      "MAE_change_%": 0.6344470277342973,
+      "noninferior_p_5pct": 1.4616937027681716e-06,
+      "DM_p": 0.41225588664763263,
+      "selected": false
+    },
+    "ST-AFC + ridge+HW combo": {
+      "vs": "ridge+HW combo (no rules)",
+      "MAE_change_%": -1.4030819189877364,
+      "noninferior_p_5pct": 0.07329919107882128,
+      "DM_p": 0.7499418913142375,
+      "selected": true
+    }
+  },
+  "pjm_h4": {
+    "ST-AFC + ridge (refit)": {
+      "vs": "Ridge (refit)",
+      "MAE_change_%": -0.001345650433093315,
+      "noninferior_p_5pct": 0.00019097351437403394,
+      "DM_p": 0.9991354716274324,
+      "selected": false
+    },
+    "ST-AFC + Holt-Winters": {
+      "vs": "Holt-Winters (ETS)",
+      "MAE_change_%": 2.5613984395002287,
+      "noninferior_p_5pct": 0.016291321778787456,
+      "DM_p": 0.019505568112151848,
+      "selected": false
+    },
+    "ST-AFC + ridge+HW combo": {
+      "vs": "ridge+HW combo (no rules)",
+      "MAE_change_%": 0.8194392487034241,
+      "noninferior_p_5pct": 6.668552795124894e-05,
+      "DM_p": 0.40276565983620016,
+      "selected": true
+    }
+  },
+  "pjm_h13": {
+    "ST-AFC + ridge (refit)": {
+      "vs": "Ridge (refit)",
+      "MAE_change_%": 0.4013498180503783,
+      "noninferior_p_5pct": 0.06310062906743562,
+      "DM_p": 0.8884871201234203,
+      "selected": false
+    },
+    "ST-AFC + Holt-Winters": {
+      "vs": "Holt-Winters (ETS)",
+      "MAE_change_%": -1.6258737870791462,
+      "noninferior_p_5pct": 3.555925271207854e-06,
+      "DM_p": 0.24085439840192993,
+      "selected": true
+    },
+    "ST-AFC + ridge+HW combo": {
+      "vs": "ridge+HW combo (no rules)",
+      "MAE_change_%": 1.12653830289835,
+      "noninferior_p_5pct": 0.04897863452119856,
+      "DM_p": 0.5988021352840084,
+      "selected": false
+    }
+  }
+}
